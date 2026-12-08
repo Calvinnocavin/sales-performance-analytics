@@ -102,8 +102,8 @@ All project resources are available in this repository:
 
 | Resource | Description |
 |---|---|
-| [Power BI Report](Power%20BI%20File/) | Access and download the Power BI report (.pbix) |
-| [Dashboard Screenshots](Screenshots/) | View screenshots of all three dashboard pages |
+| [Power BI Report](Power%20BI%20Report/) | Access and download the Power BI report (.pbix) |
+| [Dashboard Screenshots](Dashboard%20Screenshots/) | View screenshots of all three dashboard pages |
 | [Dataset](Dataset/) | Explore the original CSV files used in this project |
 
 ## 6. Tools & Technologies
