@@ -120,10 +120,10 @@ All project resources are available in this repository:
 ```text
 sales-performance-analytics/
 │
-├── Power BI File/
+├── Power BI Report/
 │   └── Olist Dashboard.pbix
 │
-├── Screenshots/
+├── Dashboard Screenshots/
 │   ├── Page 1 - Sales Performance.png
 │   ├── Page 2 - Logistics Performance.png
 │   └── Page 3 - Customer Insights.png
