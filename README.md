@@ -30,8 +30,6 @@ It provides information across multiple business dimensions, including:
 - Customer reviews and satisfaction scores
 - Geolocation information based on Brazilian postal codes
 
-The dataset is organised into multiple related CSV files, allowing analysis of e-commerce operations from different perspectives.
-
 ### Dataset Structure
 
 | Dataset | Description |
@@ -98,7 +96,17 @@ Key areas of analysis:
 - Unique customer and repeat purchase patterns
 - Average items per order
 
-## 5. Tools & Technologies
+## 5. Project Files
+
+All project resources are available in this repository:
+
+| Resource | Description |
+|---|---|
+| [Power BI Report](Power%20BI%20File/) | Access and download the Power BI report (.pbix) |
+| [Dashboard Screenshots](Screenshots/) | View screenshots of all three dashboard pages |
+| [Dataset](Dataset/) | Explore the original CSV files used in this project |
+
+## 6. Tools & Technologies
 
 | Tool / Technology | Application |
 |---|---|
@@ -107,13 +115,13 @@ Key areas of analysis:
 | DAX | Measures, KPI calculations and analytical metrics |
 | Data Modelling | Table relationships and data organisation |
 
-## 6. Repository Structure
+## 7. Repository Structure
 
 ```text
 sales-performance-analytics/
 │
 ├── Power BI File/
-│   └── [Your Power BI File].pbix
+│   └── Olist Dashboard.pbix
 │
 ├── Screenshots/
 │   ├── Page 1 - Sales Performance.png
@@ -126,18 +134,17 @@ sales-performance-analytics/
 └── README.md
 ```
 
-## 7. Data Source & Acknowledgement
+## 8. Data Source & Acknowledgement
 
 The dataset used in this project was originally published by Olist on Kaggle.
 
 **Dataset Source:**  
-[ Brazilian E-Commerce Public Dataset by Olist ](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 Credit and acknowledgement go to Olist for making this dataset publicly available for data analysis and learning purposes.
 
 **Dataset Licence:** CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International).
 
-## 8. Disclaimer
+## 9. Disclaimer
 
 This project was developed for portfolio and learning purposes. The analysis and visualisations are independently created using the publicly available Olist dataset.
-
