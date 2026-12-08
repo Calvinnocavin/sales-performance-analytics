@@ -1,55 +1,143 @@
 # Olist E-Commerce Sales & Business Performance Analytics
 
-An interactive Power BI project exploring sales performance, logistics operations, and customer insights using the Brazilian E-Commerce Public Dataset by Olist.
+An interactive Power BI project focused on analysing e-commerce sales, delivery performance, and customer insights using the Brazilian E-Commerce Public Dataset by Olist.
 
-## 📊 Dashboard Preview
+## 1. Business Context
 
-### 1. Sales Performance Overview
+Olist is a Brazilian e-commerce platform that connects small businesses with online marketplaces. Through Olist, merchants can sell their products across different sales channels and fulfil orders using Olist's logistics partners.
 
-Analyse overall sales performance, order trends, and geographical distribution.
+When a customer places an order, the seller is notified to prepare and fulfil the purchase. After delivery, customers can provide feedback through a satisfaction survey, including a review score and written comments.
 
-![Sales Performance Dashboard](Screenshots/Page%201%20-%20Sales%20Performance.png)
+This business model creates opportunities to analyse different aspects of e-commerce operations, from sales transactions and payment behaviour to delivery efficiency and customer satisfaction.
 
-### 2. Logistics & Delivery Performance
+## 2. Dataset Overview
 
-Evaluate delivery efficiency, on-time delivery performance, and freight costs.
+**Dataset:** Brazilian E-Commerce Public Dataset by Olist  
+**Source:** [Kaggle - Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)  
+**Data Period:** 2016–2018  
+**Volume:** Approximately 100,000 orders  
+**Geographic Coverage:** Brazil
 
-![Logistics Dashboard](Screenshots/Page%202%20-%20Logistics%20Performance.png)
+The dataset contains anonymised real commercial data from orders placed through Olist's online marketplace operations.
 
-### 3. Customer Satisfaction & Product Insights
+It provides information across multiple business dimensions, including:
 
-Explore customer review scores, satisfaction levels, and purchasing behaviour.
+- Order details and order status
+- Product prices and freight costs
+- Customer and seller locations
+- Payment methods and transaction values
+- Product categories and attributes
+- Customer reviews and satisfaction scores
+- Geolocation information based on Brazilian postal codes
 
-![Customer Insights Dashboard](Screenshots/Page%203%20-%20Customer%20Insights.png)
+The dataset is organised into multiple related CSV files, allowing analysis of e-commerce operations from different perspectives.
 
-## 🛠️ Tools & Technologies
+### Dataset Structure
 
-| Tool | Purpose |
+| Dataset | Description |
 |---|---|
-| Power BI Desktop | Dashboard development and data visualisation |
-| Power Query | Data cleaning and transformation |
-| DAX | Measures and business calculations |
-| Data Modelling | Table relationships and analytical model design |
+| `olist_orders_dataset.csv` | Order status and purchase, approval and delivery dates |
+| `olist_order_items_dataset.csv` | Products purchased, seller information, prices and freight values |
+| `olist_customers_dataset.csv` | Customer identifiers and location information |
+| `olist_sellers_dataset.csv` | Seller identifiers and location information |
+| `olist_products_dataset.csv` | Product attributes and category information |
+| `olist_order_payments_dataset.csv` | Payment methods, instalments and payment values |
+| `olist_order_reviews_dataset.csv` | Customer review scores and written feedback |
+| `olist_geolocation_dataset.csv` | Brazilian postal codes and geographical coordinates |
+| `product_category_name_translation.csv` | Portuguese-to-English product category translations |
 
-## 📁 Repository Structure
+**Data Considerations:**
+
+- A single order may contain multiple items.
+- Items within the same order may be fulfilled by different sellers.
+- Customer and seller location information can be used to explore geographical patterns.
+- The dataset has been anonymised, and references to companies and partners in review text have been replaced with fictional names.
+
+## 3. Project Objectives
+
+The main objective of this project is to transform raw e-commerce data into meaningful business insights through an interactive Power BI report.
+
+The analysis focuses on three key areas:
+
+- **Sales Performance:** Understand sales trends, order activity and geographical sales distribution.
+- **Logistics Performance:** Evaluate delivery efficiency and identify potential delivery issues.
+- **Customer Insights:** Explore customer satisfaction, purchasing behaviour and review patterns.
+
+## 4. Dashboard Pages
+
+### Page 1: Sales Performance Overview
+
+Provides an overview of overall e-commerce sales performance and business activity.
+
+Key areas of analysis:
+- Total sales and order performance
+- Average order value (AOV)
+- Active seller performance
+- Sales distribution across Brazilian states
+- Historical sales trends
+
+### Page 2: Logistics & Delivery Performance
+
+Focuses on order fulfilment and delivery efficiency.
+
+Key areas of analysis:
+- Average delivery time
+- On-time delivery rate
+- Actual versus estimated delivery performance
+- Delivery performance across different states
+- Freight costs and their distribution
+
+### Page 3: Customer Satisfaction & Product Insights
+
+Explores customer experience and purchasing patterns.
+
+Key areas of analysis:
+- Average customer review score
+- Distribution of review ratings
+- Low-rating review analysis
+- Unique customer and repeat purchase patterns
+- Average items per order
+
+## 5. Tools & Technologies
+
+| Tool / Technology | Application |
+|---|---|
+| Power BI Desktop | Interactive dashboard development and data visualisation |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures, KPI calculations and analytical metrics |
+| Data Modelling | Table relationships and data organisation |
+
+## 6. Repository Structure
 
 ```text
 sales-performance-analytics/
+│
 ├── Power BI File/
-│   └── Olist Dashboard.pbix
+│   └── [Your Power BI File].pbix
+│
 ├── Screenshots/
+│   ├── Page 1 - Sales Performance.png
+│   ├── Page 2 - Logistics Performance.png
+│   └── Page 3 - Customer Insights.png
+│
 ├── Dataset/
+│   └── Original CSV files
+│
 └── README.md
 ```
 
-## 📂 Dataset
+## 7. Data Source & Acknowledgement
 
-**Source:** Brazilian E-Commerce Public Dataset by Olist
+The dataset used in this project was originally published by Olist on Kaggle.
 
-The dataset contains information about orders, customers, sellers, products, payments, and reviews.
+**Dataset Source:**  
+[ Brazilian E-Commerce Public Dataset by Olist ](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-The original CSV files used in this project are included in the `Dataset` folder.
+Credit and acknowledgement go to Olist for making this dataset publicly available for data analysis and learning purposes.
 
-## 📝 Disclaimer
+**Dataset Licence:** CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International).
 
-This project was developed for portfolio and learning purposes using a publicly available e-commerce dataset.
+## 8. Disclaimer
+
+This project was developed for portfolio and learning purposes. The analysis and visualisations are independently created using the publicly available Olist dataset.
+
