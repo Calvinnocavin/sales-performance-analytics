@@ -120,16 +120,23 @@ All project resources are available in this repository:
 ```text
 sales-performance-analytics/
 │
-├── Power BI Report/
-│   └── Olist Dashboard.pbix
-│
 ├── Dashboard Screenshots/
-│   ├── Page 1 - Sales Performance.png
-│   ├── Page 2 - Logistics Performance.png
-│   └── Page 3 - Customer Insights.png
+│   ├── Sales Performance Overall.png
+│   ├── Logistics and Delivery Performance.png
+│   └── Customer and Product Insights.png
 │
 ├── Dataset/
-│   └── Original CSV files
+│   └── olist_customers_dataset.csv
+│   └── olist_geolocation_dataset.csv
+│   └── olist_order_items_dataset.csv
+│   └── olist_order_payments_dataset.csv
+│   └── olist_order_reviews_dataset.csv
+│   └── olist_orders_dataset.csv
+│   └── olist_products_dataset.csv
+│   └── olist_sellers_dataset.csv
+│
+├── Power BI Report/
+│   └── dashboard.pbix
 │
 └── README.md
 ```
