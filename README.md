@@ -65,36 +65,40 @@ The analysis focuses on three key areas:
 
 ### Page 1: Sales Performance Overview
 
-Provides an overview of overall e-commerce sales performance and business activity.
+Provides an overview of overall e-commerce sales performance, seller activity and geographical sales distribution.
 
-Key areas of analysis:
-- Total sales and order performance
-- Average order value (AOV)
-- Active seller performance
-- Sales distribution across Brazilian states
-- Historical sales trends
+**Key areas of analysis:**
+
+- **Overall Sales Performance:** Monitor key business KPIs, including Total Sales, Total Orders, Average Order Value (AOV) and Active Sellers, with Year-over-Year (YoY) comparisons and previous-year reference values.
+- **Monthly Sales Trends:** Track monthly sales performance by comparing current-year results against the previous year to identify sales growth patterns and historical trends.
+- **Seller Growth & Sales Productivity:** Track monthly active seller growth alongside average sales per active seller to evaluate seller expansion and sales productivity over time.
+- **Monthly Order Trends:** Compare monthly order volumes against the previous year to identify YoY growth patterns and changes in order activity.
+- **Geographical Sales Distribution:** Compare current-year and previous-year sales across Brazilian states, with geographical mapping to visualise sales concentration and distribution by state.
 
 ### Page 2: Logistics & Delivery Performance
 
-Focuses on order fulfilment and delivery efficiency.
+Focuses on order fulfilment, delivery efficiency and seller shipping performance across different geographical regions.
 
-Key areas of analysis:
-- Average delivery time
-- On-time delivery rate
-- Actual versus estimated delivery performance
-- Delivery performance across different states
-- Freight costs and their distribution
+**Key areas of analysis:**
+
+- **Delivery Performance KPIs:** Monitor key logistics metrics, including Average Delivery Days, On-Time Delivery Rate, Average Freight per Order, Delivered Orders and Seller Shipping Compliance, with YoY comparisons and previous-year reference values.
+- **Actual vs. Estimated Delivery Time:** Compare actual delivery times against estimated delivery times to evaluate delivery performance and identify differences in delivery timelines.
+- **Delivery Efficiency Across States:** Analyse delivered order volumes alongside late delivery rates across Brazilian states to identify geographical differences in delivery performance.
+- **Freight Cost Distribution:** Compare average freight costs per order across Brazilian states to identify customer destinations with higher delivery costs.
+- **Delivery Volume Trends:** Track delivered order volumes over time to understand monthly delivery activity and operational workload.
+- **Seller Shipping Compliance:** Monitor seller shipping compliance trends to assess changes in sellers' ability to meet their shipping deadlines.
 
 ### Page 3: Customer Satisfaction & Product Insights
 
-Explores customer experience and purchasing patterns.
+Explores customer experience, purchasing behaviour, payment preferences and product category performance.
 
-Key areas of analysis:
-- Average customer review score
-- Distribution of review ratings
-- Low-rating review analysis
-- Unique customer and repeat purchase patterns
-- Average items per order
+**Key areas of analysis:**
+
+- **Customer Experience KPIs:** Monitor key customer metrics, including Average Review Score, 1-Star Review Rate, Unique Customers, Repeat Customer Rate and Average Items per Order, with YoY comparisons and previous-year reference values.
+- **Customer Distribution by State:** Analyse the distribution of unique and repeat customers across Brazilian states to understand geographical differences in customer purchasing patterns.
+- **Top Product Categories by Order Volume:** Identify the top 10 or 20 product categories based on order volume to highlight popular categories and purchasing demand.
+- **Customer Payment Preferences:** Examine order volume, payment method distribution and average instalments across different payment types to understand customer payment preferences.
+- **Customer Satisfaction by Product Category:** Compare review scores, negative feedback and order volumes across product categories to explore relationships between product demand and customer satisfaction.
 
 ## 5. Project Files
 
