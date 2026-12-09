@@ -1,6 +1,6 @@
 # Olist E-Commerce Sales & Business Performance Analytics
 
-An interactive Power BI project focused on analysing e-commerce sales, delivery performance, and customer insights using the Brazilian E-Commerce Public Dataset by Olist.
+An interactive Power BI project focused on analysing e-commerce sales, delivery performance and customer insights using the Brazilian E-Commerce Public Dataset by Olist.
 
 ## 1. Business Context
 
