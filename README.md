@@ -75,7 +75,7 @@ Provides an overview of overall e-commerce sales performance, seller activity an
 - **Monthly Order Trends:** Compare monthly order volumes against the previous year to identify YoY growth patterns and changes in order activity.
 - **Geographical Sales Distribution:** Compare current-year and previous-year sales across Brazilian states, with geographical mapping to visualise sales concentration and distribution by state.
 
-### Page 2: Logistics & Delivery Performance
+### Page 2: Logistics and Delivery Performance
 
 Focuses on order fulfilment, delivery efficiency and seller shipping performance across different geographical regions.
 
@@ -88,7 +88,7 @@ Focuses on order fulfilment, delivery efficiency and seller shipping performance
 - **Delivery Volume Trends:** Track delivered order volumes over time to understand monthly delivery activity and operational workload.
 - **Seller Shipping Compliance:** Monitor seller shipping compliance trends to assess changes in sellers' ability to meet their shipping deadlines.
 
-### Page 3: Customer Satisfaction & Product Insights
+### Page 3: Customer Satisfaction and Product Insights
 
 Explores customer experience, purchasing behaviour, payment preferences and product category performance.
 
