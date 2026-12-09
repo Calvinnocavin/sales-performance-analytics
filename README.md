@@ -49,7 +49,7 @@ It provides information across multiple business dimensions, including:
 - A single order may contain multiple items.
 - Items within the same order may be fulfilled by different sellers.
 - Customer and seller location information can be used to explore geographical patterns.
-- The dataset has been anonymised, and references to companies and partners in review text have been replaced with fictional names.
+- The dataset has been anonymised and references to companies and partners in review text have been replaced with fictional names.
 
 ## 3. Project Objectives
 
